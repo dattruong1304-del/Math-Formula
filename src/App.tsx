@@ -842,9 +842,7 @@ export default function App() {
                 )}
               </div>
 
-              {/* Recent history */}
-              {history.length > 0 && (
-                <div className="mt-8 pt-6 border-t border-[var(--border)]">
+              <div className="mt-8 pt-6 border-t border-[var(--border)]">
                   <h3 className="text-sm font-semibold text-[var(--muted)] mb-3 flex items-center gap-2">
                     <Clock size={14} /> Gần đây xem
                   </h3>
@@ -864,10 +862,13 @@ export default function App() {
                     })}
                   </div>
                 </div>
-              )}
             </>
           )}
         </main>
-      </div>
+      <footer className="text-center text-xs text-[var(--muted)] py-4 border-t border-[var(--border)] bg-[var(--bg)]">
+        <p>© {new Date().getFullYear()} MathFormula — Thư viện công thức Toán THPT</p>
+        <p className="mt-1">Thiết kế &amp; phát triển bởi <span className="font-semibold text-[var(--text)]">Thành Đạt SJ</span></p>
+      </footer>
+    </div>
   )
 }
